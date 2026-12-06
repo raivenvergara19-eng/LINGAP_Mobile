@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/StatTile"
+    android:layout_margin="4dp">
+
+    <ImageView
+        android:id="@+id/ivStatIcon"
+        style="@style/StatIcon"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/tvStatNumber"
+        style="@style/StatNumber" />
+
+    <TextView
+        android:id="@+id/tvStatLabel"
+        style="@style/StatLabel" />
+</LinearLayout>

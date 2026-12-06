@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:orientation="vertical">
+
+    <!-- Header (changes subtitle/title per tab) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivHeaderPup"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="@string/cd_pup_logo"
+                android:src="@drawable/pup_logo" />
+
+            <ImageView
+                android:id="@+id/ivHeaderLingap"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="6dp"
+                android:contentDescription="@string/cd_lingap_logo"
+                android:src="@drawable/lingap_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/header_brand"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/ivBell"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/cd_notifications"
+                android:padding="8dp"
+                android:src="@drawable/ic_bell"
+                app:tint="@color/white" />
+
+            <TextView
+                android:id="@+id/tvAvatar"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_avatar"
+                android:contentDescription="@string/cd_account_menu"
+                android:gravity="center"
+                android:textColor="@color/maroon"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvHeaderSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:alpha="0.85"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvHeaderTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/white"
+            android:textSize="28sp" />
+    </LinearLayout>
+
+    <!-- Tab content: only one pane is visible at a time -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <include layout="@layout/pane_overview" />
+
+        <include layout="@layout/pane_schedule" />
+
+        <include layout="@layout/pane_availability" />
+
+        <include layout="@layout/pane_updates" />
+    </LinearLayout>
+
+    <!-- Bottom navigation -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/card_border" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tabOverview"
+            style="@style/TabItem">
+
+            <View
+                android:id="@+id/tabIndicator0"
+                style="@style/TabIndicator" />
+
+            <ImageView
+                android:id="@+id/tabIcon0"
+                style="@style/TabIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_home" />
+
+            <TextView
+                android:id="@+id/tabLabel0"
+                style="@style/TabLabel"
+                android:text="@string/nav_overview" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabSchedule"
+            style="@style/TabItem">
+
+            <View
+                android:id="@+id/tabIndicator1"
+                style="@style/TabIndicator" />
+
+            <ImageView
+                android:id="@+id/tabIcon1"
+                style="@style/TabIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_calendar" />
+
+            <TextView
+                android:id="@+id/tabLabel1"
+                style="@style/TabLabel"
+                android:text="@string/nav_schedule" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabAvailability"
+            style="@style/TabItem">
+
+            <View
+                android:id="@+id/tabIndicator2"
+                style="@style/TabIndicator" />
+
+            <ImageView
+                android:id="@+id/tabIcon2"
+                style="@style/TabIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_clock" />
+
+            <TextView
+                android:id="@+id/tabLabel2"
+                style="@style/TabLabel"
+                android:text="@string/nav_availability" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabUpdates"
+            style="@style/TabItem">
+
+            <View
+                android:id="@+id/tabIndicator3"
+                style="@style/TabIndicator" />
+
+            <ImageView
+                android:id="@+id/tabIcon3"
+                style="@style/TabIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_bell" />
+
+            <TextView
+                android:id="@+id/tabLabel3"
+                style="@style/TabLabel"
+                android:text="@string/nav_updates" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
