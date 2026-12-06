@@ -1,5 +1,3 @@
-# LINGAP_Mobile
-
 # LINGAP Staff Portal (Android, XML + Kotlin)
 
 Front-end prototype of the counselor mobile app of **LINGAP** (Learner Intake and Needs-based
