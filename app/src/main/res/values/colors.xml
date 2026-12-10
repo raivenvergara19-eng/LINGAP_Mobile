@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="maroon">#7B0A10</color>
+    <color name="maroon_dark">#620509</color>
+    <color name="maroon_mid">#9A1119</color>
+    <color name="yellow">#F5B800</color>
+    <color name="yellow_light">#FFC800</color>
+    <color name="cream">#FBF6F2</color>
+    <color name="card_border">#EFE3DF</color>
+    <color name="input_border">#E3DADA</color>
+    <color name="text_dark">#1F1A1A</color>
+    <color name="text_muted">#6F6767</color>
+    <color name="text_hint">#9C9494</color>
+    <color name="pink_tint">#F8ECEC</color>
+    <color name="pink_icon">#E8787D</color>
+    <color name="tab_inactive">#E3B9B9</color>
+    <color name="chip_grey_bg">#F2EEEE</color>
+    <color name="chip_grey_text">#5F5757</color>
+    <color name="ok_bg">#DDF2E4</color>
+    <color name="ok_text">#1F7A45</color>
+    <color name="pending_bg">#FDF0C4</color>
+    <color name="pending_text">#8A6200</color>
+    <color name="error_red">#C62828</color>
+    <color name="hero_overlay">#D97B0A10</color>
+    <color name="splash_bottom">#F1F1F4</color>
+    <color name="info_bg">#E0E7FF</color>
+    <color name="info_text">#3730A3</color>
+    <color name="urgent_bg">#FDE2E2</color>
+    <color name="urgent_text">#B3261E</color>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LINGAP</string>
+
+    <string name="cd_pup_logo">PUP logo</string>
+    <string name="cd_lingap_logo">LINGAP logo</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_account_menu">Account menu</string>
+    <string name="cd_toggle_password">Show or hide password</string>
+
+    <string name="splash_title">LINGAP</string>
+    <string name="splash_welcome">Welcome back</string>
+    <string name="splash_subtitle">Sign in to manage student care and appointments.</string>
+    <string name="splash_signin">Sign in</string>
+    <string name="splash_hint">Tap or swipe up</string>
+
+    <string name="login_university">POLYTECHNIC UNIVERSITY OF THE PHILIPPINES</string>
+    <string name="login_office">✦ Guidance &amp; Counseling Office</string>
+    <string name="login_role">Counselor</string>
+    <string name="login_label_email">Staff email</string>
+    <string name="login_label_password">Password</string>
+    <string name="login_default_email">counselor@pup.edu.ph</string>
+    <string name="login_hint_email">name@pup.edu.ph</string>
+    <string name="login_hint_password">Enter your password</string>
+    <string name="login_button">Sign in to staff portal</string>
+    <string name="err_email_empty">Enter your staff email.</string>
+    <string name="err_email_invalid">Enter a valid email address.</string>
+    <string name="err_email_domain">Use your PUP staff email (@pup.edu.ph).</string>
+    <string name="err_password_empty">Enter your password.</string>
+    <string name="err_password_short">Password must be at least 8 characters.</string>
+    <string name="err_credentials">Incorrect staff email or password. %1$d attempt(s) left.</string>
+    <string name="err_locked">Account locked after 5 failed attempts. Contact the System Admin.</string>
+
+    <string name="header_brand">LINGAP</string>
+    <string name="header_portal">LINGAP</string>
+    <string name="greeting_morning">Good morning, Counselor</string>
+    <string name="greeting_afternoon">Good afternoon, Counselor</string>
+    <string name="greeting_evening">Good evening, Counselor</string>
+    <string name="title_schedule">Appointments</string>
+    <string name="title_availability">My availability</string>
+    <string name="title_updates">Announcements</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_availability">Availability</string>
+    <string name="nav_updates">Updates</string>
+    <string name="menu_sign_out">Sign out</string>
+    <string name="signout_title">Sign out?</string>
+    <string name="signout_message">You will return to the staff sign-in screen.</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="glance_label">YOUR DAY AT A GLANCE</string>
+    <plurals name="sessions_today">
+        <item quantity="one">%1$d session today</item>
+        <item quantity="other">%1$d sessions today</item>
+    </plurals>
+    <string name="first_appointment_fmt">Your first appointment begins at %1$s.</string>
+    <string name="no_appointments_today">You have no appointments today.</string>
+    <string name="stat_today">Today</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_week">This week</string>
+    <string name="stat_updates">Updates</string>
+    <string name="section_todays_schedule">Today\'s schedule</string>
+    <string name="section_upcoming">Upcoming appointments</string>
+    <string name="see_all">See all</string>
+    <string name="empty_appointments">No appointments for today.</string>
+
+    <string name="schedule_today_fmt">TODAY · %1$s</string>
+    <string name="schedule_heading">Student sessions</string>
+    <string name="schedule_hint">Tap an appointment to view its details.</string>
+    <string name="today">Today</string>
+    <string name="status_confirmed">Confirmed</string>
+    <string name="status_pending">Pending</string>
+
+    <string name="detail_title">Appointment details</string>
+    <string name="detail_student">Student</string>
+    <string name="detail_number">Student number</string>
+    <string name="detail_time">Time</string>
+    <string name="detail_concern">Concern</string>
+    <string name="detail_modality">Modality</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_time_fmt">%1$s · %2$s</string>
+
+    <string name="current_status_label">CURRENT STATUS</string>
+    <string name="current_status_note">Shown to the front desk and Chief Counselor.</string>
+    <string name="counselor_available">Available</string>
+    <string name="counselor_in_session">In Session</string>
+    <string name="counselor_official_business">On Official Business</string>
+    <string name="counselor_on_leave">On Leave</string>
+    <string name="toast_status_fmt">Status set to %1$s</string>
+
+    <string name="create_announcement">+ Create announcement</string>
+    <string name="published_fmt">Published %1$s · %2$s</string>
+    <string name="published_today">today</string>
+    <string name="empty_announcements">No announcements yet.</string>
+    <string name="create_title">Create announcement</string>
+    <string name="field_title">Title</string>
+    <string name="field_message">Message</string>
+    <string name="field_audience">Audience</string>
+    <string name="hint_title">e.g. Wellness Week is coming</string>
+    <string name="hint_message">Write the announcement here</string>
+    <string name="publish">Publish</string>
+    <string name="err_ann_title">Title must be at least 3 characters.</string>
+    <string name="err_ann_message">Message must be at least 10 characters.</string>
+    <string name="toast_published">Announcement published.</string>
+
+    <string-array name="audience_options">
+        <item>All students</item>
+        <item>Grade 11</item>
+        <item>Grade 12</item>
+    </string-array>
+</resources>
